@@ -1,0 +1,25 @@
+# Rust
+/target/
+
+# Node / web
+node_modules/
+/web/dist/
+
+# Env & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# POS local runtime files
+snapshot.json
+outbox.jsonl
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
